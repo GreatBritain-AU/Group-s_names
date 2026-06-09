@@ -1,6 +1,6 @@
 'use strict';
 
-let regex = /F[EDM]20\d{2}(?:-\d+)?/gi;
+let regex = /^(?:F[EDM]|f[edm])20\d{2}(?:-\d+)?$/;
 
 const arrGroups = [
 'FE2021-5',
